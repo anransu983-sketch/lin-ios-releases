@@ -1,8 +1,8 @@
 {
-  "version": "0.10.20",
-  "build": 32,
-  "notes": "修复导入闪退：服务器去重自检；终端导入后台试解密带进度取消与诊断，扩 Argon2id/UTF-16 候选",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.20-unsigned.ipa",
-  "sha256": "8f34d5cf392e8f3cef8eb4fbb796f62bc85ab7a38cb251b403143692ce0dd1fc",
-  "size": 35590035
+  "version": "0.10.21",
+  "build": 33,
+  "notes": "修复 MPV 播放闪退（升级 MPVKit 1.1.1、隔离 MpvMetalLayer 渲染层、补齐后台视频卸载）并恢复 MPV 可切换；修复 SSH 终端闪退（scrypt 越界、后台线程写 @Published、指纹校验）并完整兼容梦盒 SSHTTY-BACKUP 备份导入；修复信号崩溃抓取与文件写入异常",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.21-unsigned.ipa",
+  "sha256": "101c37ad0529dd6a6136dc3b17093827a32b64fe258b3eb637d52a54ec819f0e",
+  "size": 35746792
 }

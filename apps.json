@@ -23,6 +23,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.10.21",
+          "buildVersion": "33",
+          "date": "2026-12-22T23:29:00Z",
+          "localizedDescription": "修复 MPV 播放闪退（升级 MPVKit 1.1.1、隔离 MpvMetalLayer、后台卸载视频输出）并恢复 MPV 可切换；修复 SSH 终端闪退并完整支持梦盒 SSHTTY-BACKUP 备份导入（含主机、密码/私钥/私钥口令、hostKeys 指纹）；修复崩溃抓取信号处理与文件写入异常",
+          "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.21-unsigned.ipa",
+          "size": 35746792,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.10.20",
           "buildVersion": "32",
           "date": "2026-12-22T15:58:00Z",
