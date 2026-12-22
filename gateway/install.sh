@@ -4,7 +4,7 @@
 set -u
 
 BIN_URL="https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/gateway/emby-gateway-rs-0.2.0"
-BIN_SHA="f85a0348fce876b66adb45a4573b7524607c163b2452ab2d6fe88da72dcd6daa"
+BIN_SHA="e4af92eb1c095c452428c1382d77fb056e2f5f371d4f8071b130d9e1a20f02e9"
 TARGET="/usr/local/bin/emby-gateway"
 BACKUP="/usr/local/bin/emby-gateway.go.bak"
 CONFIG="/etc/emby-gateway/config.json"
