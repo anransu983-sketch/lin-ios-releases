@@ -23,6 +23,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.10.17",
+          "buildVersion": "29",
+          "date": "2026-12-22T12:05:39Z",
+          "localizedDescription": "反代面板每小时流量无数据时明说需网关升级不画假图；深紫页导航与分段文字改白；底栏不再遮挡记录入口",
+          "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.17-unsigned.ipa",
+          "size": 31009383,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.10.16",
           "buildVersion": "28",
           "date": "2026-12-22T11:09:03Z",
