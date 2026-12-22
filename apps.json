@@ -23,6 +23,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.10.18",
+          "buildVersion": "30",
+          "date": "2026-12-22T12:32:53Z",
+          "localizedDescription": "新增 SSH 终端（学梦盒插件：服务器卡片点选直连、IP隐藏、私钥生成、指纹校验、迁移备份口令加密、梦盒备份粘贴导入、一键命令）；反代面板已升级节点部分显示",
+          "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.18-unsigned.ipa",
+          "size": 35524248,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.10.17",
           "buildVersion": "29",
           "date": "2026-12-22T12:05:39Z",
