@@ -23,6 +23,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.10.20",
+          "buildVersion": "32",
+          "date": "2026-12-22T15:58:00Z",
+          "localizedDescription": "修复导入闪退；终端导入后台化带进度取消诊断，扩候选",
+          "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.20-unsigned.ipa",
+          "size": 35590035,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.10.19",
           "buildVersion": "31",
           "date": "2026-12-22T14:48:50Z",
