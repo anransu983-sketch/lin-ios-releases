@@ -1,0 +1,47 @@
+{
+  "name": "琳 Lin",
+  "identifier": "com.suanran.lin.source",
+  "subtitle": "Emby 媒体播放器",
+  "description": "琳 iOS 官方发版源。未签名 IPA，用自己的 Apple ID 签名安装；免费账号每 7 天续期一次。BariStore、AltStore、SideStore 均可订阅。",
+  "iconURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/icon.png",
+  "website": "https://github.com/anransu983-sketch/lin-ios-releases",
+  "tintColor": "#6657D9",
+  "sourceURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/apps.json",
+  "featuredApps": [
+    "com.suanran.lin"
+  ],
+  "apps": [
+    {
+      "name": "琳",
+      "bundleIdentifier": "com.suanran.lin",
+      "developerName": "Silva",
+      "subtitle": "Emby 媒体播放器 · 弹幕 · 双引擎",
+      "localizedDescription": "琳是连接自己 Emby 服务器的媒体播放器：多服务器聚合海报墙、VLC / MPV 双引擎、弹幕自动匹配、跳过片头片尾、离线下载、小组件与灵动岛。需要自备 Emby 服务器。\n\n未签名 IPA，需用自己的 Apple ID 签名安装，免费账号 7 天续期一次。",
+      "iconURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/icon.png",
+      "tintColor": "#6657D9",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.10.16",
+          "buildVersion": "28",
+          "date": "2026-12-22T11:09:03Z",
+          "localizedDescription": "MPV 保守档+实验开关、崩溃抓取、预告片解析、反代面板四tab",
+          "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.16-unsigned.ipa",
+          "size": 31003860,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "进入加锁的观影环境时，用 Face ID 验证是你本人",
+          "NSPhotoLibraryAddUsageDescription": "把截取的播放画面保存到相册"
+        }
+      }
+    }
+  ],
+  "news": []
+}
