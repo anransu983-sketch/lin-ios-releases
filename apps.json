@@ -8,7 +8,8 @@
   "tintColor": "#6657D9",
   "sourceURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/apps.json",
   "featuredApps": [
-    "com.suanran.lin"
+    "com.suanran.lin",
+    "com.suanran.linterm"
   ],
   "apps": [
     {
@@ -22,6 +23,15 @@
       "category": "entertainment",
       "screenshots": [],
       "versions": [
+        {
+          "version": "0.10.23",
+          "buildVersion": "35",
+          "date": "2026-12-23T02:22:14Z",
+          "localizedDescription": "SSH 终端拆为独立 App「琳终端」，琳内移除终端入口与 SwiftTerm/Citadel 依赖，包体变小；含 0.10.22 的 2x 长按/自动跳过修复与反代面板重做、0.10.21 的 MPV 与终端导入修复",
+          "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.23-unsigned.ipa",
+          "size": 31359661,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.10.21",
           "buildVersion": "33",
@@ -85,6 +95,32 @@
           "NSFaceIDUsageDescription": "进入加锁的观影环境时，用 Face ID 验证是你本人",
           "NSPhotoLibraryAddUsageDescription": "把截取的播放画面保存到相册"
         }
+      }
+    },
+    {
+      "name": "琳终端",
+      "bundleIdentifier": "com.suanran.linterm",
+      "developerName": "Silva",
+      "subtitle": "SSH 终端 · 服务器点选直连",
+      "localizedDescription": "琳终端是独立的 SSH 终端：服务器卡片点选直连、IP 全程隐藏、密码/私钥登录（存钥匙串）、生成 ed25519 密钥对、主机指纹校验、一键命令、功能键条、迁移备份口令加密导出/导入（含安卓梦盒 SSHTTY-BACKUP）。\n\n未签名 IPA，需用自己的证书或 Apple ID 签名安装。",
+      "iconURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/term-icon.png",
+      "tintColor": "#7C3AED",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-23T02:22:14Z",
+          "localizedDescription": "琳终端首版：自琳 0.10.22 拆出，服务器点选直连、IP 隐藏、密码/私钥登录、ed25519 密钥生成、指纹校验、一键命令、功能键条、迁移备份导入导出（含梦盒 SSHTTY-BACKUP）",
+          "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-term-1.0.0-unsigned.ipa",
+          "size": 4682312,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
       }
     }
   ],
