@@ -1,8 +1,8 @@
 {
-  "version": "0.10.21",
-  "build": 33,
-  "notes": "修复 MPV 播放闪退（升级 MPVKit 1.1.1、隔离 MpvMetalLayer 渲染层、补齐后台视频卸载）并恢复 MPV 可切换；修复 SSH 终端闪退（scrypt 越界、后台线程写 @Published、指纹校验）并完整兼容梦盒 SSHTTY-BACKUP 备份导入；修复信号崩溃抓取与文件写入异常",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.21-unsigned.ipa",
-  "sha256": "101c37ad0529dd6a6136dc3b17093827a32b64fe258b3eb637d52a54ec819f0e",
-  "size": 35746792
+  "version": "0.10.23",
+  "build": 35,
+  "notes": "SSH 终端拆为独立 App「琳终端」1.0.0，琳内移除终端入口与 SwiftTerm/Citadel 依赖；含 0.10.22 的 2x 长按/自动跳过修复与反代面板重做、0.10.21 的 MPV 与终端导入修复",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.23-unsigned.ipa",
+  "sha256": "7a815950058abc93594807ad7bc97058e074701a549d98d375beb9ce27c27ec6",
+  "size": 31359661
 }
