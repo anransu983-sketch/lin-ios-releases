@@ -109,6 +109,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.1.0",
+          "buildVersion": "2",
+          "date": "2026-12-23T04:20:14Z",
+          "localizedDescription": "琳终端 1.1.0：按梦盒 sshtty v22 源码全面对齐——梦盒风 UI+仓鼠原图；迁移备份导出改 SSHTTY-BACKUP 原生格式与梦盒互通、导入明示覆盖计数；一键测试/管理（TcpQuality/融合怪/IP 体检/NodeQuality/一键 CF/调优+回滚）；指纹 TOFU 覆盖终端与一键 exec；存档损坏隔离自愈；切后台自动重绘、复制屏/复制全部",
+          "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-term-1.1.0-unsigned.ipa",
+          "size": 6061716,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.0",
           "buildVersion": "1",
           "date": "2026-12-23T02:22:14Z",
