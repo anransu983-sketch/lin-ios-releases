@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0",
-  "build": 1,
-  "notes": "琳终端首版：自琳 0.10.22 拆出，服务器点选直连、IP 隐藏、密码/私钥登录、ed25519 密钥生成、指纹校验、一键命令、功能键条、迁移备份导入导出（含梦盒 SSHTTY-BACKUP）",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-term-1.0.0-unsigned.ipa",
-  "sha256": "bc474189dbf58ec28308d70f871a5e2e803783bb8803425386b956dfb937397f",
-  "size": 4682312
+  "version": "1.1.0",
+  "build": 2,
+  "notes": "琳终端 1.1.0：按梦盒 sshtty v22 源码全面对齐——梦盒风 UI+仓鼠原图；迁移备份导出改 SSHTTY-BACKUP 原生格式（PBKDF2 60 万次+AES-GCM，与梦盒互通，导入明示覆盖计数）；一键测试/管理（TcpQuality/融合怪/IP 体检/NodeQuality/一键 CF/调优+回滚，确认后远端执行、进度轮询、报告链接卡）；指纹 TOFU 覆盖终端与一键 exec；存档损坏隔离自愈；切后台自动重绘、复制屏/复制全部",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-term-1.1.0-unsigned.ipa",
+  "sha256": "1c5c862bb3a690cdeb5eef66e1d69665db7d58b957dd25d208c2438f33fc797c",
+  "size": 6061716
 }
