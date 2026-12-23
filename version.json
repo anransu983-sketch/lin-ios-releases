@@ -1,8 +1,8 @@
 {
-  "version": "0.10.24",
-  "build": 36,
-  "notes": "修复播放页右上角「…」点击无反应，出错页可重试、换引擎、换线路；修复自动下一集、切集进度串集和片尾停止失效；重写下载管理（进度、取消、排队）与 MPV 本地代理；媒体库改为滚动分页，不再只显示前 300 部；修复智能搜索结果丢失、登录信息被误删、更新提醒漏报和弹幕配错季；修复深色模式下看不清的按钮",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.24-unsigned.ipa",
-  "sha256": "b829a06a1d2ffa82564e522dafc499a82ede8713230cc6a46fd54d20e860888b",
-  "size": 31471636
+  "version": "0.10.25",
+  "build": 37,
+  "notes": "设置页重组为播放、内容与外观、服务器与网络、数据与诊断四组，角标、评分、弹幕各只留一个入口；播放页「更多」面板重新设计，换新图标和布局；续播 MKV 时提前读取文件头和索引，减少起播等待；反代流量面板重做为总览、节点、请求三页，新增实时网速、时段热力图、回源延迟、网关配置和断开播放（部分功能需网关支持），并修正状态码与今日流量统计",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.25-unsigned.ipa",
+  "sha256": "9f4303eb34514b3825b3c213b3da1c65e0aa5158bac786d3ba4741abf33cb355",
+  "size": 31720169
 }
