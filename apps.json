@@ -24,6 +24,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.10.24",
+          "buildVersion": "36",
+          "date": "2026-12-23T16:20:53Z",
+          "localizedDescription": "修复播放页右上角「…」点击无反应，出错页可重试、换引擎、换线路；修复自动下一集、切集进度串集和片尾停止失效；重写下载管理（进度、取消、排队）与 MPV 本地代理；媒体库改为滚动分页，不再只显示前 300 部；修复智能搜索结果丢失、登录信息被误删、更新提醒漏报和弹幕配错季；修复深色模式下看不清的按钮",
+          "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.24-unsigned.ipa",
+          "size": 31471636,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.10.23",
           "buildVersion": "35",
           "date": "2026-12-23T02:22:14Z",

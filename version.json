@@ -1,8 +1,8 @@
 {
-  "version": "0.10.23",
-  "build": 35,
-  "notes": "SSH 终端拆为独立 App「琳终端」1.0.0，琳内移除终端入口与 SwiftTerm/Citadel 依赖；含 0.10.22 的 2x 长按/自动跳过修复与反代面板重做、0.10.21 的 MPV 与终端导入修复",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.23-unsigned.ipa",
-  "sha256": "7a815950058abc93594807ad7bc97058e074701a549d98d375beb9ce27c27ec6",
-  "size": 31359661
+  "version": "0.10.24",
+  "build": 36,
+  "notes": "修复播放页右上角「…」点击无反应，出错页可重试、换引擎、换线路；修复自动下一集、切集进度串集和片尾停止失效；重写下载管理（进度、取消、排队）与 MPV 本地代理；媒体库改为滚动分页，不再只显示前 300 部；修复智能搜索结果丢失、登录信息被误删、更新提醒漏报和弹幕配错季；修复深色模式下看不清的按钮",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.24-unsigned.ipa",
+  "sha256": "b829a06a1d2ffa82564e522dafc499a82ede8713230cc6a46fd54d20e860888b",
+  "size": 31471636
 }
