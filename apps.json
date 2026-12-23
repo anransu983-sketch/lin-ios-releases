@@ -109,6 +109,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.1.1",
+          "buildVersion": "3",
+          "date": "2026-12-23T07:24:10Z",
+          "localizedDescription": "琳终端 1.1.1：修复导入梦盒备份后私钥连接报「私钥格式不支持」的问题，完整兼容 OpenSSH（Ed25519/RSA）、传统 PKCS#1 RSA（BEGIN RSA PRIVATE KEY，含加密 PEM）、PKCS#8（Ed25519/RSA/ECDSA）及 SEC1 ECDSA（P-256/384/521），同步支持多格式私钥查看公钥",
+          "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-term-1.1.1-unsigned.ipa",
+          "size": 6079359,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.1.0",
           "buildVersion": "2",
           "date": "2026-12-23T04:20:14Z",

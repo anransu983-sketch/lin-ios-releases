@@ -1,8 +1,8 @@
 {
-  "version": "1.1.0",
-  "build": 2,
-  "notes": "琳终端 1.1.0：按梦盒 sshtty v22 源码全面对齐——梦盒风 UI+仓鼠原图；迁移备份导出改 SSHTTY-BACKUP 原生格式（PBKDF2 60 万次+AES-GCM，与梦盒互通，导入明示覆盖计数）；一键测试/管理（TcpQuality/融合怪/IP 体检/NodeQuality/一键 CF/调优+回滚，确认后远端执行、进度轮询、报告链接卡）；指纹 TOFU 覆盖终端与一键 exec；存档损坏隔离自愈；切后台自动重绘、复制屏/复制全部",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-term-1.1.0-unsigned.ipa",
-  "sha256": "1c5c862bb3a690cdeb5eef66e1d69665db7d58b957dd25d208c2438f33fc797c",
-  "size": 6061716
+  "version": "1.1.1",
+  "build": 3,
+  "notes": "琳终端 1.1.1：修复导入梦盒备份后私钥连接报「私钥格式不支持」的问题，完整兼容 OpenSSH（Ed25519/RSA）、传统 PKCS#1 RSA（BEGIN RSA PRIVATE KEY，含加密 PEM）、PKCS#8（Ed25519/RSA/ECDSA）及 SEC1 ECDSA（P-256/384/521），同步支持多格式私钥查看公钥",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-term-1.1.1-unsigned.ipa",
+  "sha256": "6780ae5a70975543f49531169eaec2e3e318ad269a55285591ad0ffd30446997",
+  "size": 6079359
 }
