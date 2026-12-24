@@ -1,8 +1,8 @@
 {
-  "version": "0.10.26",
-  "build": 38,
-  "notes": "首页轮播图和详情页的预告片改用 YouTube 官方播放器，海报停约 2 秒后淡入（手机需能访问 YouTube，用流量时要把「轮播图播放预告片」设为「总是」）；轮播图显示片名 Logo，发现页背景和底栏跟随海报变色；长按倍速可左右滑调速、上滑锁定；榜单加载时显示占位，失败可重试，下拉刷新会重新加载",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.26-unsigned.ipa",
-  "sha256": "347996c7a0d1ddb0ade9c199178f34d998599597d72f73abca653adc1e97789d",
-  "size": 31754431
+  "version": "0.10.27",
+  "build": 39,
+  "notes": "MPV 起播把文件头和末尾索引一起提前取，10 分钟内重播同一集不用重新要；跳转和续播时旧请求不再抢带宽；轮播图底部过渡更柔和，文字上移；预告片在后台或被盖住时不再误判为播放失败；诊断日志增加平均网速和等数据时间",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.27-unsigned.ipa",
+  "sha256": "f0ddad935da0987b7eb4e440580b2fe0d8c5e80b5ef04391c784b489f00cf5c5",
+  "size": 31770323
 }

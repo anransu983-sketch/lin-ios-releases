@@ -24,6 +24,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.10.27",
+          "buildVersion": "39",
+          "date": "2026-12-24T02:43:44Z",
+          "localizedDescription": "MPV 起播把文件头和末尾索引一起提前取，10 分钟内重播同一集不用重新要；跳转和续播时旧请求不再抢带宽；轮播图底部过渡更柔和，文字上移；预告片在后台或被盖住时不再误判为播放失败；诊断日志增加平均网速和等数据时间",
+          "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.27-unsigned.ipa",
+          "size": 31770323,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.10.26",
           "buildVersion": "38",
           "date": "2026-12-24T01:25:16Z",
