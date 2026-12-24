@@ -24,6 +24,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.10.26",
+          "buildVersion": "38",
+          "date": "2026-12-24T01:25:16Z",
+          "localizedDescription": "首页轮播图和详情页的预告片改用 YouTube 官方播放器，海报停约 2 秒后淡入（手机需能访问 YouTube，用流量时要把「轮播图播放预告片」设为「总是」）；轮播图显示片名 Logo，发现页背景和底栏跟随海报变色；长按倍速可左右滑调速、上滑锁定；榜单加载时显示占位，失败可重试，下拉刷新会重新加载",
+          "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.26-unsigned.ipa",
+          "size": 31754431,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.10.25",
           "buildVersion": "37",
           "date": "2026-12-23T18:38:05Z",

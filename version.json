@@ -1,8 +1,8 @@
 {
-  "version": "0.10.25",
-  "build": 37,
-  "notes": "设置页重组为播放、内容与外观、服务器与网络、数据与诊断四组，角标、评分、弹幕各只留一个入口；播放页「更多」面板重新设计，换新图标和布局；续播 MKV 时提前读取文件头和索引，减少起播等待；反代流量面板重做为总览、节点、请求三页，新增实时网速、时段热力图、回源延迟、网关配置和断开播放（部分功能需网关支持），并修正状态码与今日流量统计",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.25-unsigned.ipa",
-  "sha256": "9f4303eb34514b3825b3c213b3da1c65e0aa5158bac786d3ba4741abf33cb355",
-  "size": 31720169
+  "version": "0.10.26",
+  "build": 38,
+  "notes": "首页轮播图和详情页的预告片改用 YouTube 官方播放器，海报停约 2 秒后淡入（手机需能访问 YouTube，用流量时要把「轮播图播放预告片」设为「总是」）；轮播图显示片名 Logo，发现页背景和底栏跟随海报变色；长按倍速可左右滑调速、上滑锁定；榜单加载时显示占位，失败可重试，下拉刷新会重新加载",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.26-unsigned.ipa",
+  "sha256": "347996c7a0d1ddb0ade9c199178f34d998599597d72f73abca653adc1e97789d",
+  "size": 31754431
 }
