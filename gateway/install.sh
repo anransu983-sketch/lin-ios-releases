@@ -3,10 +3,10 @@
 # 用法：root 执行  curl -fsSL <install.sh 地址> | bash
 set -u
 
-BIN_URL="https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/gateway/emby-gateway-rs-0.2.0"
-BIN_SHA="e4af92eb1c095c452428c1382d77fb056e2f5f371d4f8071b130d9e1a20f02e9"
+BIN_URL="https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/gateway/emby-gateway-rs-0.2.1"
+BIN_SHA="3b62d414bca1fe4b8ed4b9ec423387a316f1f8302cdb329d81fc7e22839aef64"
 TARGET="/usr/local/bin/emby-gateway"
-BACKUP="/usr/local/bin/emby-gateway.go.bak"
+BACKUP="/usr/local/bin/emby-gateway.rs-0.2.0.bak"
 CONFIG="/etc/emby-gateway/config.json"
 TMP="$(mktemp /tmp/emby-gateway-rs.XXXXXX)"
 
@@ -67,5 +67,5 @@ else
 fi
 
 rm -f "$TMP"
-echo "✓ 换好了：Rust 版网关运行中。打开琳反代后台确认这台在线有数，再播一集验证。"
+echo "✓ 换好了：Rust 版网关 rs-0.2.1 运行中（回环对端免 cn_only）。打开琳反代后台确认这台版本变 rs-0.2.1、请求不再全 403。"
 echo "  回滚命令：install -m 0755 $BACKUP $TARGET && systemctl restart emby-gateway"
