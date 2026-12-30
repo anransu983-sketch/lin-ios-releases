@@ -24,6 +24,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.10.31",
+          "buildVersion": "43",
+          "date": "2026-12-30T05:35:50Z",
+          "localizedDescription": "画中画优化：离开自动进入画中画默认开（手动关过的不覆盖），回桌面/切应用自动缩成小窗，拉控制中心等临时打断不误触发；小窗里播放、暂停、快进快退与进度同步；点小窗回琳恢复全屏续播不重播，后台关小窗暂停并回写进度；画中画全链路日志。",
+          "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.31-unsigned.ipa",
+          "size": 32306661,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.10.30",
           "buildVersion": "42",
           "date": "2026-12-27T14:45:00Z",
@@ -102,15 +111,6 @@
           "localizedDescription": "修复 MPV 播放闪退（升级 MPVKit 1.1.1、隔离 MpvMetalLayer、后台卸载视频输出）并恢复 MPV 可切换；修复 SSH 终端闪退并完整支持梦盒 SSHTTY-BACKUP 备份导入（含主机、密码/私钥/私钥口令、hostKeys 指纹）；修复崩溃抓取信号处理与文件写入异常",
           "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.21-unsigned.ipa",
           "size": 35746792,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.10.20",
-          "buildVersion": "32",
-          "date": "2026-12-22T15:58:00Z",
-          "localizedDescription": "修复导入闪退；终端导入后台化带进度取消诊断，扩候选",
-          "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.20-unsigned.ipa",
-          "size": 35590035,
           "minOSVersion": "17.0"
         }
       ],
