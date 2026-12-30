@@ -24,6 +24,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.10.32",
+          "buildVersion": "44",
+          "date": "2026-12-30T06:28:42Z",
+          "localizedDescription": "画中画黑边修复：小窗比例跟随片源，画面填满窗口不再上下黑边（全屏各画幅模式观感不变）；起播后小窗未就绪时点按不再报错，排队等就绪自动打开，超时有提示。",
+          "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.32-unsigned.ipa",
+          "size": 32309183,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.10.31",
           "buildVersion": "43",
           "date": "2026-12-30T05:35:50Z",
@@ -102,15 +111,6 @@
           "localizedDescription": "SSH 终端拆为独立 App「琳终端」，琳内移除终端入口与 SwiftTerm/Citadel 依赖，包体变小；含 0.10.22 的 2x 长按/自动跳过修复与反代面板重做、0.10.21 的 MPV 与终端导入修复",
           "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.23-unsigned.ipa",
           "size": 31359661,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.10.21",
-          "buildVersion": "33",
-          "date": "2026-12-22T23:29:00Z",
-          "localizedDescription": "修复 MPV 播放闪退（升级 MPVKit 1.1.1、隔离 MpvMetalLayer、后台卸载视频输出）并恢复 MPV 可切换；修复 SSH 终端闪退并完整支持梦盒 SSHTTY-BACKUP 备份导入（含主机、密码/私钥/私钥口令、hostKeys 指纹）；修复崩溃抓取信号处理与文件写入异常",
-          "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.21-unsigned.ipa",
-          "size": 35746792,
           "minOSVersion": "17.0"
         }
       ],
