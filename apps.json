@@ -24,6 +24,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.10.33",
+          "buildVersion": "45",
+          "date": "2026-12-31T17:59:14Z",
+          "localizedDescription": "聊天更像和她聊天：长期记忆保留 2000 条、每轮带 200 条原文、满 200 条整理（手动几条也能整）；气泡带头像，标题显示她的名字，切换收进菜单；观影记录扩到最近 60 部并挪到对话末尾；记录页海报缺失修复。",
+          "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.33-unsigned.ipa",
+          "size": 32337943,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.10.32",
           "buildVersion": "44",
           "date": "2026-12-30T06:28:42Z",
@@ -102,15 +111,6 @@
           "localizedDescription": "修复播放页右上角「…」点击无反应，出错页可重试、换引擎、换线路；修复自动下一集、切集进度串集和片尾停止失效；重写下载管理（进度、取消、排队）与 MPV 本地代理；媒体库改为滚动分页，不再只显示前 300 部；修复智能搜索结果丢失、登录信息被误删、更新提醒漏报和弹幕配错季；修复深色模式下看不清的按钮",
           "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.24-unsigned.ipa",
           "size": 31471636,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.10.23",
-          "buildVersion": "35",
-          "date": "2026-12-23T02:22:14Z",
-          "localizedDescription": "SSH 终端拆为独立 App「琳终端」，琳内移除终端入口与 SwiftTerm/Citadel 依赖，包体变小；含 0.10.22 的 2x 长按/自动跳过修复与反代面板重做、0.10.21 的 MPV 与终端导入修复",
-          "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.23-unsigned.ipa",
-          "size": 31359661,
           "minOSVersion": "17.0"
         }
       ],
