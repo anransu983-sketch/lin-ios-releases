@@ -24,6 +24,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.10.34",
+          "buildVersion": "46",
+          "date": "2026-12-31T19:24:44Z",
+          "localizedDescription": "聊天页微信式改版：灰底、方形头像、绿白气泡带尾巴、时间分隔、微信输入栏；可设自己的头像（菜单或点头像选图，可恢复默认）；菜单可切换模型（搜索/刷新/手填）。顶栏只留返回、名字和「…」，长期记忆与清空收进菜单。",
+          "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.34-unsigned.ipa",
+          "size": 32404249,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.10.33",
           "buildVersion": "45",
           "date": "2026-12-31T17:59:14Z",
@@ -102,15 +111,6 @@
           "localizedDescription": "设置页重组为播放、内容与外观、服务器与网络、数据与诊断四组，角标、评分、弹幕各只留一个入口；播放页「更多」面板重新设计，换新图标和布局；续播 MKV 时提前读取文件头和索引，减少起播等待；反代流量面板重做为总览、节点、请求三页，新增实时网速、时段热力图、回源延迟、网关配置和断开播放（部分功能需网关支持），并修正状态码与今日流量统计",
           "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.25-unsigned.ipa",
           "size": 31720169,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.10.24",
-          "buildVersion": "36",
-          "date": "2026-12-23T16:20:53Z",
-          "localizedDescription": "修复播放页右上角「…」点击无反应，出错页可重试、换引擎、换线路；修复自动下一集、切集进度串集和片尾停止失效；重写下载管理（进度、取消、排队）与 MPV 本地代理；媒体库改为滚动分页，不再只显示前 300 部；修复智能搜索结果丢失、登录信息被误删、更新提醒漏报和弹幕配错季；修复深色模式下看不清的按钮",
-          "downloadURL": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.24-unsigned.ipa",
-          "size": 31471636,
           "minOSVersion": "17.0"
         }
       ],
